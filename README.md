@@ -76,7 +76,7 @@ Initial model comparison results from the notebook:
 | Logistic Regression | 88.00% |
 | KNN | 78.50% |
 | Gaussian Naive Bayes | 86.00% |
-| Random Forest | 90.50% |
+| Random Forest | 93.62% |
 
 The Random Forest classifier achieved a **mean cross-validation accuracy of 93.62%** in the notebook's 5-fold cross-validation experiment.
 
